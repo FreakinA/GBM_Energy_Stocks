@@ -1,0 +1,5 @@
+Starting Price (June 30, 2026): $103.96
+Actual July 31, 2026 Close:     $120.48
+Mean simulated July 31 price:   $104.60
+P(July 31 price > S0):          50.96%
+P(July 31 price > Actual):      5.99%
